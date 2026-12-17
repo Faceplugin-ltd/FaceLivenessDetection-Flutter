@@ -25,7 +25,7 @@ EXTERNAL SOURCES:
     :path: ".symlinks/plugins/url_launcher_ios/ios"
 
 SPEC CHECKSUMS:
-  face_liveness_sdk: 1219a9f7561ead95ccf9f8a0b9d518e98e062e44
+  face_liveness_sdk: f53b19f754d31135c601c25fa088d94c983c3069
   Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
   shared_preferences_foundation: a7c3904f2dedb3701dd1903cb152ef5e7df92422
   url_launcher_ios: 7a95fa5b60cc718a708b8f2966718e93db0cef1b

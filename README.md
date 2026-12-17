@@ -125,18 +125,15 @@ page, or run `python run_android.py` / `python run_ios.py` — the runner downlo
 binaries from Releases into the paths below. AGP refuses `implementation(files("…aar"))` on a
 library module, so the engine always arrives through `:libfacesdk` — never `android/libs/`.
 
-**iOS** — four bundles from **`runtime.zip`** on the
+**iOS** — one engine from **`runtime.zip`** on the
 [FaceRecognition-LivenessDetection-iOS Releases](https://github.com/Faceplugin-ltd/FaceRecognition-LivenessDetection-iOS/releases/tag/latest)
-page (`run_ios.py` downloads and stages them if missing):
+page (`run_ios.py` downloads and stages it if missing):
 
 ```text
-ios/Frameworks/facerecognitionsdk.framework
-ios/Frameworks/FacePluginSDK.xcframework
-ios/Frameworks/FacePlugin.xcframework
-ios/Frameworks/FaceDetect.xcframework
+ios/Frameworks/facerecognitionsdk.xcframework
 ```
 
-`pod install` fails with a named list if any is missing, so a missing engine is reported before the
+`pod install` fails if it is missing, so a missing engine is reported before the
 build rather than as a link error.
 
 ## Run the demo
